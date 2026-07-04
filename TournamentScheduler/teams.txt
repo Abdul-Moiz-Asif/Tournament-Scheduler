@@ -1,0 +1,8 @@
+T1,Real Madrid,0,0,0
+T2,Barcelona,0,0,0
+T3,Bayern Munich,0,0,0
+T4,Liverpool,0,0,0
+T5,Man City,0,0,0
+T6,PSG,0,0,0
+T7,Chelsea,0,0,0
+T8,Juventus,0,0,0

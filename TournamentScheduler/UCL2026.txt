@@ -1,0 +1,48 @@
+TEAMS 8
+T8,Juventus,10,9,12,7,3,1,3
+T7,Chelsea,12,14,9,7,4,0,3
+T6,PSG,9,15,17,7,3,0,4
+T5,Man City,12,11,11,7,4,0,3
+T4,Liverpool,11,14,12,7,3,2,2
+T3,Bayern Munich,12,14,12,7,4,0,3
+T2,Barcelona,10,12,12,7,3,1,3
+T1,Real Madrid,5,6,10,7,1,2,4
+MATCHES 35
+M1,T8,T1,Round-Robin,Finished,0,0
+M2,T7,T2,Round-Robin,Finished,0,2
+M3,T6,T3,Round-Robin,Finished,4,3
+M4,T5,T4,Round-Robin,Finished,2,3
+M5,T8,T2,Round-Robin,Finished,1,0
+M6,T1,T3,Round-Robin,Finished,0,2
+M7,T7,T4,Round-Robin,Finished,4,3
+M8,T6,T5,Round-Robin,Finished,4,0
+M9,T8,T3,Round-Robin,Finished,2,4
+M10,T2,T4,Round-Robin,Finished,2,2
+M11,T1,T5,Round-Robin,Finished,1,3
+M12,T7,T6,Round-Robin,Finished,4,0
+M13,T8,T4,Round-Robin,Finished,3,1
+M14,T3,T5,Round-Robin,Finished,1,0
+M15,T2,T6,Round-Robin,Finished,4,3
+M16,T1,T7,Round-Robin,Finished,1,3
+M17,T8,T5,Round-Robin,Finished,1,2
+M18,T4,T6,Round-Robin,Finished,2,0
+M19,T3,T7,Round-Robin,Finished,0,2
+M20,T2,T1,Round-Robin,Finished,2,0
+M21,T8,T6,Round-Robin,Finished,0,4
+M22,T5,T7,Round-Robin,Finished,1,0
+M23,T4,T1,Round-Robin,Finished,0,0
+M24,T3,T2,Round-Robin,Finished,3,1
+M25,T8,T7,Round-Robin,Finished,2,1
+M26,T6,T1,Round-Robin,Finished,0,4
+M27,T5,T2,Round-Robin,Finished,3,1
+M28,T4,T3,Round-Robin,Finished,3,1
+QF1,T7,T1,Quarter-Final,Finished,1,2
+QF2,T3,T6,Quarter-Final,Finished,3,2
+QF3,T5,T8,Quarter-Final,Finished,3,1
+QF4,T4,T2,Quarter-Final,Finished,3,2
+SF1,T1,T3,Semi-Final,Finished,1,2
+SF2,T5,T4,Semi-Final,Finished,4,3
+F1,T3,T5,Final,Finished,4,3
+KNOCKOUT_STAGE Completed
+WINNER Bayern Munich
+FINALISTS Bayern Munich,Man City,4,3
